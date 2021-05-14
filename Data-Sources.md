@@ -1,6 +1,4 @@
-#### Available Occupations (USDOL/ETA)
-
- The following data elements are included:
+# Data Sources
 
 #### availableocc
 A list of occupations officially recognized as apprenticeable by the U.S. Office of Apprenticeship (OA) is derived from the United States Department of Labor, Employment and Training Administration (USDOL/ETA).
